@@ -5,7 +5,7 @@
 -목록 작성하기
 
 [VS Code 공식 사이트](https://code.visualstudio.com/)
-![눈밭위의말](https://cdn.pixabay.com/photo/2026/11/07/06/45/arabervollblut-black-horse-10561321_1280.jpg)
+![말사진](images/말.jpg))
 
 
 
